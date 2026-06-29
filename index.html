@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Shonitor Dashboard</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+body {
+    margin: 0;
+    background: #000;
+    color: #00ff88;
+    font-family: 'Share Tech Mono', monospace;
+}
+
+/* Top bar */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px;
+    border-bottom: 1px solid #00ff8840;
+    background: rgba(0,0,0,0.8);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.status {
+    color: #00ff88;
+    opacity: 0.8;
+}
+
+/* Layout */
+.container {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    height: calc(100vh - 60px);
+}
+
+/* Sidebar */
+.sidebar {
+    border-right: 1px solid #00ff8830;
+    padding: 20px;
+}
+
+.sidebar h3 {
+    margin-bottom: 10px;
+}
+
+.nav a {
+    display: block;
+    padding: 10px;
+    margin: 5px 0;
+    color: #00ff88;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    border: 1px solid #00ff88;
+    background: #00ff8810;
+}
+
+/* Main */
+.main {
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* Cards */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    border: 1px solid #00ff8840;
+    padding: 15px;
+    background: rgba(0,0,0,0.6);
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #00ff88;
+    transform: scale(1.02);
+}
+
+/* Terminal box */
+.terminal {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #00ff8840;
+    background: black;
+}
+
+input {
+    width: 100%;
+    background: black;
+    border: none;
+    color: #00ff88;
+    outline: none;
+    font-family: inherit;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SHONITOR // DASHBOARD</div>
+    <div class="status">STATUS: ONLINE</div>
+</header>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h3>MENU</h3>
+        <div class="nav">
+            <a href="#">Home</a>
+            <a href="#">Tools</a>
+            <a href="#">Terminal</a>
+            <a href="#">Status</a>
+            <a href="#">Settings</a>
+        </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <h2>Welcome, Operator</h2>
+        <p>Secure system interface initialized.</p>
+
+        <div class="grid">
+            <div class="card">
+                <h3>System Scan</h3>
+                <p>Run diagnostics on network status.</p>
+            </div>
+
+            <div class="card">
+                <h3>Security Layer</h3>
+                <p>Firewall integrity: ACTIVE</p>
+            </div>
+
+            <div class="card">
+                <h3>IP Monitor</h3>
+                <p>Tracking connections in real-time.</p>
+            </div>
+
+            <div class="card">
+                <h3>Data Core</h3>
+                <p>Encrypted storage online.</p>
+            </div>
+        </div>
+
+        <!-- TERMINAL -->
+        <div class="terminal">
+            <p>> Shonitor Terminal v1.0</p>
+            <p>> Type "help" for commands</p>
+            <input placeholder="Enter command..." />
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
